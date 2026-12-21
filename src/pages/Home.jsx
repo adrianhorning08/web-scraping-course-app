@@ -434,7 +434,7 @@ export default function Home() {
             {
               question: "What if I'm not satisfied?",
               answer:
-                "If you're dissatisfied with the content, I offer a 100% refund. Simply contact me at adrian@thewebscrapingguy.com.",
+                "If you're dissatisfied with the content, I offer a 100% refund. Simply contact me at adrian@scrapecreators.com.",
             },
             {
               question: "Can I scrape any website?",

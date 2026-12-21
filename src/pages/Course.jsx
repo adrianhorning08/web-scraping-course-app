@@ -582,7 +582,7 @@ export default function Course() {
                 >
                   Discord community
                 </a>{" "}
-                or email me directly at adrian@thewebscrapingguy.com
+                or email me directly at adrian@scrapecreators.com
               </p>
             </div>
           </div>
