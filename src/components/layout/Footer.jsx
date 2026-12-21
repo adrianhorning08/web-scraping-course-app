@@ -26,7 +26,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="mailto:adrian@thewebscrapingguy.com" className="text-gray-400 hover:text-white transition-colors">
+                <a href="mailto:adrian@scrapecreators.com" className="text-gray-400 hover:text-white transition-colors">
                   Contact
                 </a>
               </li>
